@@ -1,0 +1,391 @@
+{
+  "cesp_version": "1.0",
+  "name": "tryndamere-pack",
+  "display_name": "Tryndamere (Classic + Demonblade)",
+  "version": "1.0.0",
+  "description": "Tryndamere voice lines (Original + Demonblade) for peon-ping.",
+  "author": {
+    "name": "Valérian Bart",
+    "github": "your-github-username"
+  },
+  "license": "All audio © Riot Games — personal/non-commercial use only",
+  "language": "en",
+  "categories": {
+    "session.start": {
+      "sounds": [
+        {
+          "file": "sounds/Tryndamere_Ban.ogg",
+          "label": "Tryndamere Ban",
+          "sha256": "76a7cf191b09ffb5d11ac2178f73e9f03f416eb34cb54f2c0688dd315034feed"
+        },
+        {
+          "file": "sounds/Tryndamere_Select_SFX.ogg",
+          "label": "Tryndamere Select SFX",
+          "sha256": "744fa6de6683c906d32d30c3abcc13aedaae39b1603d1061d167348e93a81e7a"
+        },
+        {
+          "file": "sounds/Tryndamere_Select.ogg",
+          "label": "Tryndamere Select",
+          "sha256": "f87091a6cb7549cc2a4cd45a3b96c35db52aaa9fc19ee9b7d0b6f1e53e4c60d2"
+        }
+      ]
+    },
+    "task.acknowledge": {
+      "sounds": [
+        {
+          "file": "sounds/Tryndamere_Demonblade_Move_0.ogg",
+          "label": "Tryndamere Demonblade Move 0",
+          "sha256": "e78969ab97c82f31cad33008eadaa85fc97b5a016d7c5b5d8de792b040da786d"
+        },
+        {
+          "file": "sounds/Tryndamere_Demonblade_Move_1.ogg",
+          "label": "Tryndamere Demonblade Move 1",
+          "sha256": "1d1e9262502f27ef2ea6778d3b0cc6e5f4b15ce6de9daa3782e2231f8d29f6e4"
+        },
+        {
+          "file": "sounds/Tryndamere_Demonblade_Move_2.ogg",
+          "label": "Tryndamere Demonblade Move 2",
+          "sha256": "0acae402e5d06e70eade98c2f84666823d792aca6e736e5b9c0e7d5fc073b79e"
+        },
+        {
+          "file": "sounds/Tryndamere_Demonblade_Move_3.ogg",
+          "label": "Tryndamere Demonblade Move 3",
+          "sha256": "bea57d3520fc44017e51a3bb58025d7691c3a244188fca198022a551c258b619"
+        },
+        {
+          "file": "sounds/Tryndamere_Demonblade_Move_4.ogg",
+          "label": "Tryndamere Demonblade Move 4",
+          "sha256": "8562ec182137b69926f8be45546811d890ce9469ec811cddaa1db60731c35b80"
+        },
+        {
+          "file": "sounds/Tryndamere_Demonblade_Move_5.ogg",
+          "label": "Tryndamere Demonblade Move 5",
+          "sha256": "1574e1d1e68c7ad016bd61c577790a37f2f56deddea9c51296e95383d8d80579"
+        },
+        {
+          "file": "sounds/Tryndamere_Demonblade_Move_6.ogg",
+          "label": "Tryndamere Demonblade Move 6",
+          "sha256": "96577e3506c8bf8ef4b6f704cd8498f6273cf706feb2db1eb51825a215e2554d"
+        },
+        {
+          "file": "sounds/Tryndamere_Demonblade_Move_7.ogg",
+          "label": "Tryndamere Demonblade Move 7",
+          "sha256": "a8ad04e54e0ac4e9bcc6a77183ab6dd9e9a45a0305ce5c8d091b16b284097e97"
+        },
+        {
+          "file": "sounds/Tryndamere_Demonblade_Move_8.ogg",
+          "label": "Tryndamere Demonblade Move 8",
+          "sha256": "72f27b4c3dd124724e802cfdeaf77c81f9714edc583a337977a8aa8e8097721a"
+        },
+        {
+          "file": "sounds/Tryndamere_Demonblade_Move_9.ogg",
+          "label": "Tryndamere Demonblade Move 9",
+          "sha256": "07c7eec348d590cd1614c71f557c702335e7112a612456c67826dcf367109b67"
+        },
+        {
+          "file": "sounds/Tryndamere_Original_Move_0.ogg",
+          "label": "Tryndamere Original Move 0",
+          "sha256": "10a4d4845fa0fbe7dd23464af56ea00edbb80a778f3013d87e9ef213caacee24"
+        },
+        {
+          "file": "sounds/Tryndamere_Original_Move_1.ogg",
+          "label": "Tryndamere Original Move 1",
+          "sha256": "3fa1d494fab0eb02448d08d63eea08a9b0c0032c6eee48562add41ad7351cf9d"
+        },
+        {
+          "file": "sounds/Tryndamere_Original_Move_2.ogg",
+          "label": "Tryndamere Original Move 2",
+          "sha256": "6f41f5771036523d4d28ad4464ead7c592beb0b51084c47c32165423b144e535"
+        },
+        {
+          "file": "sounds/Tryndamere_Original_Move_3.ogg",
+          "label": "Tryndamere Original Move 3",
+          "sha256": "466bddf05f77cdb733b168ca76c173a38913296d5273f800d79a76f3185724be"
+        },
+        {
+          "file": "sounds/Tryndamere_Original_Move_4.ogg",
+          "label": "Tryndamere Original Move 4",
+          "sha256": "71940206930060583c18f939d670ebb3cde2f575577305f9c6f2bff5a3277d9d"
+        }
+      ]
+    },
+    "task.complete": {
+      "sounds": [
+        {
+          "file": "sounds/Tryndamere_Demonblade_Attack_0.ogg",
+          "label": "Tryndamere Demonblade Attack 0",
+          "sha256": "91a924e326432cb3415a672395683ed0699173349d3a52518a8b32095c9073b7"
+        },
+        {
+          "file": "sounds/Tryndamere_Demonblade_Attack_1.ogg",
+          "label": "Tryndamere Demonblade Attack 1",
+          "sha256": "a1da03f1b398238e07b006f3bb2bd0ff8b26ea52d4de339664f51e6fc2e68685"
+        },
+        {
+          "file": "sounds/Tryndamere_Demonblade_Attack_2.ogg",
+          "label": "Tryndamere Demonblade Attack 2",
+          "sha256": "45cddb3fa05abe8a9bdd9c3fefe01698ce9af3f0dc6985864bbe1475152d30df"
+        },
+        {
+          "file": "sounds/Tryndamere_Demonblade_Attack_3.ogg",
+          "label": "Tryndamere Demonblade Attack 3",
+          "sha256": "d7ed80478de4193628d43d5e969678cc1e4631d60d49bd7baf765321106c7c77"
+        },
+        {
+          "file": "sounds/Tryndamere_Demonblade_Attack_4.ogg",
+          "label": "Tryndamere Demonblade Attack 4",
+          "sha256": "fb3bdd1d5206306d0a51b4210a1a3dda3c7f6fe84008ab35c7320e81b5db51b2"
+        },
+        {
+          "file": "sounds/Tryndamere_Demonblade_Attack_5.ogg",
+          "label": "Tryndamere Demonblade Attack 5",
+          "sha256": "27e4ad14e97891f7ed666af80840bc97cdd9781f9ad2fa6fb3c0420121baeb17"
+        },
+        {
+          "file": "sounds/Tryndamere_Demonblade_Attack_6.ogg",
+          "label": "Tryndamere Demonblade Attack 6",
+          "sha256": "b0096b4f672145dc0dde0e05b26fff274ebfcf42fb1e4bc9c292e2cea6e0456d"
+        },
+        {
+          "file": "sounds/Tryndamere_Original_Attack_0.ogg",
+          "label": "Tryndamere Original Attack 0",
+          "sha256": "466bddf05f77cdb733b168ca76c173a38913296d5273f800d79a76f3185724be"
+        },
+        {
+          "file": "sounds/Tryndamere_Original_Attack_1.ogg",
+          "label": "Tryndamere Original Attack 1",
+          "sha256": "3fa1d494fab0eb02448d08d63eea08a9b0c0032c6eee48562add41ad7351cf9d"
+        },
+        {
+          "file": "sounds/Tryndamere_Original_Attack_2.ogg",
+          "label": "Tryndamere Original Attack 2",
+          "sha256": "6f41f5771036523d4d28ad4464ead7c592beb0b51084c47c32165423b144e535"
+        },
+        {
+          "file": "sounds/Tryndamere_Original_Attack_3.ogg",
+          "label": "Tryndamere Original Attack 3",
+          "sha256": "10a4d4845fa0fbe7dd23464af56ea00edbb80a778f3013d87e9ef213caacee24"
+        },
+        {
+          "file": "sounds/Tryndamere_Original_Attack_4.ogg",
+          "label": "Tryndamere Original Attack 4",
+          "sha256": "71940206930060583c18f939d670ebb3cde2f575577305f9c6f2bff5a3277d9d"
+        },
+        {
+          "file": "sounds/Tryndamere_Original_Attack_5.ogg",
+          "label": "Tryndamere Original Attack 5",
+          "sha256": "aee44d16db2029518d59616d86a121305f8d12d6c8655227efc85523d77b16c8"
+        }
+      ]
+    },
+    "task.error": {
+      "sounds": [
+        {
+          "file": "sounds/Tryndamere_Demonblade_Death_0.ogg",
+          "label": "Tryndamere Demonblade Death 0",
+          "sha256": "8a9ad115e8bfaaa6fc05c1700acd8b1fad3db0386c229e72b05c3e905c324426"
+        },
+        {
+          "file": "sounds/Tryndamere_Demonblade_Death_1.ogg",
+          "label": "Tryndamere Demonblade Death 1",
+          "sha256": "e546aad3473c96be4c76fc931bfb5d54ac49ef5166b17912d2fd762cfda5052d"
+        },
+        {
+          "file": "sounds/Tryndamere_Demonblade_Death_2.ogg",
+          "label": "Tryndamere Demonblade Death 2",
+          "sha256": "6e713c30616a9c01eafcd6d8298a70e3c12dbe4eb9011584e152f7e203f15611"
+        },
+        {
+          "file": "sounds/Tryndamere_Demonblade_Death_3.ogg",
+          "label": "Tryndamere Demonblade Death 3",
+          "sha256": "23922bd92c544f0204ed3d658a89bba01096d7d6374bcf8197ed2f89c305b7de"
+        },
+        {
+          "file": "sounds/Tryndamere_Original_Death_0.ogg",
+          "label": "Tryndamere Original Death 0",
+          "sha256": "822c3cbb6cffd185e0ffca045b8b45706b4e5626a054ac8f0d123afe8dd5672a"
+        },
+        {
+          "file": "sounds/Tryndamere_Original_Death_1.ogg",
+          "label": "Tryndamere Original Death 1",
+          "sha256": "b1708802f29b2187fcfabf32a1548d24eca72034a700afd66f003087348b1fbd"
+        },
+        {
+          "file": "sounds/Tryndamere_Original_Death_2.ogg",
+          "label": "Tryndamere Original Death 2",
+          "sha256": "32d07394a9d890cf0e8ef414fc45a51b6717deca71a4f4f20b34c34d2ca06b79"
+        }
+      ]
+    },
+    "input.required": {
+      "sounds": [
+        {
+          "file": "sounds/Tryndamere_Demonblade_Joke_0.ogg",
+          "label": "Tryndamere Demonblade Joke 0",
+          "sha256": "5f2b13dc73cdf3f241b508e590679bf01b942fb0ebd8b5b7419fcad67babaed3"
+        },
+        {
+          "file": "sounds/Tryndamere_Demonblade_Joke_1.ogg",
+          "label": "Tryndamere Demonblade Joke 1",
+          "sha256": "6e3e49b6b553d21fdd84adddf3fb05164a52aed4a2fc94b3c3fc70d7416ee5c7"
+        },
+        {
+          "file": "sounds/Tryndamere_Demonblade_Taunt_0.ogg",
+          "label": "Tryndamere Demonblade Taunt 0",
+          "sha256": "cb4c231ecd2187de794c09f936133551c72f4dff31218958f2809c44b0913d61"
+        },
+        {
+          "file": "sounds/Tryndamere_Demonblade_Taunt_1.ogg",
+          "label": "Tryndamere Demonblade Taunt 1",
+          "sha256": "5f63bfe24057f8d4c5567813c2ed9f1ba275659247490df6a4f9dd3e3060b719"
+        },
+        {
+          "file": "sounds/Tryndamere_Original_Joke.ogg",
+          "label": "Tryndamere Original Joke",
+          "sha256": "64a5bfe77c3519a534a748869b49204345e40f79c6cff6acff30e6d93a5a7189"
+        },
+        {
+          "file": "sounds/Tryndamere_Original_Taunt.ogg",
+          "label": "Tryndamere Original Taunt",
+          "sha256": "d9c949f4314508f67371d867361737e84d37b92b91465978d81fa28d1dcc72c4"
+        }
+      ]
+    },
+    "resource.limit": {
+      "sounds": [
+        {
+          "file": "sounds/Tryndamere_Demonblade_Laugh_0.ogg",
+          "label": "Tryndamere Demonblade Laugh 0",
+          "sha256": "50f92fc7d2f35714bbe5cf991a62bf7c31ac3f238cf7a8f35e316c97a924d468"
+        },
+        {
+          "file": "sounds/Tryndamere_Demonblade_Laugh_1.ogg",
+          "label": "Tryndamere Demonblade Laugh 1",
+          "sha256": "bda8bf2da056f405f5517c236bfd1d5d1928382219fa0a7d759ed5644b1aa15d"
+        },
+        {
+          "file": "sounds/Tryndamere_Demonblade_Laugh_2.ogg",
+          "label": "Tryndamere Demonblade Laugh 2",
+          "sha256": "a480dacd43940c6b2aa817f1ab5a0cdcb98a46d40b50b073df9605837982adc8"
+        },
+        {
+          "file": "sounds/Tryndamere_Demonblade_Laugh_3.ogg",
+          "label": "Tryndamere Demonblade Laugh 3",
+          "sha256": "f1c47584455faf83228137ae92b3c19c8b8e2a4801561dff6c9b7b03274ff6aa"
+        },
+        {
+          "file": "sounds/Tryndamere_Original_Laugh_0.ogg",
+          "label": "Tryndamere Original Laugh 0",
+          "sha256": "28223d99fdae879f6a3e14fbffb323217ae033d3180b3f2a1dd0bf893b2c4fe2"
+        },
+        {
+          "file": "sounds/Tryndamere_Original_Laugh_1.ogg",
+          "label": "Tryndamere Original Laugh 1",
+          "sha256": "be9954220210ebf56a4de369eaf1b8616d1393533e29b136446856d3a76964f8"
+        },
+        {
+          "file": "sounds/Tryndamere_Original_Laugh_2.ogg",
+          "label": "Tryndamere Original Laugh 2",
+          "sha256": "953bc3710edc237f33a7f76572b1178bf8904a28ff1769cda74feef0b9ef21b3"
+        }
+      ]
+    },
+    "task.progress": {
+      "sounds": [
+        {
+          "file": "sounds/Tryndamere_Demonblade_R_0.ogg",
+          "label": "Tryndamere Demonblade R 0",
+          "sha256": "900b3f85d6d082c94b53933692fe8a188849ac3cc3d1022051a109d3b821df39"
+        },
+        {
+          "file": "sounds/Tryndamere_Demonblade_R_1.ogg",
+          "label": "Tryndamere Demonblade R 1",
+          "sha256": "f4449f0664d0e337215f2066beab6864ed29a4c6eca6754b9998fba8e4596e61"
+        },
+        {
+          "file": "sounds/Tryndamere_Demonblade_R_2.ogg",
+          "label": "Tryndamere Demonblade R 2",
+          "sha256": "445224c17d2a4238957f0f9841b6bbcedbeb211b9af0270ed81b044f0b9b9d00"
+        },
+        {
+          "file": "sounds/Tryndamere_Demonblade_R_3.ogg",
+          "label": "Tryndamere Demonblade R 3",
+          "sha256": "ddbccb3093e51ab7dff9a32aa9ce84a5384acee7cb45ac15ca141c975f48c483"
+        },
+        {
+          "file": "sounds/Tryndamere_Demonblade_R_Cast_SFX.ogg",
+          "label": "Tryndamere Demonblade R Cast SFX",
+          "sha256": "67945213874a99a540f117c877629458f0bf1ad2d7183545be78b389cee41ec6"
+        },
+        {
+          "file": "sounds/Tryndamere_Original_R_Cast_SFX.ogg",
+          "label": "Tryndamere Original R Cast SFX",
+          "sha256": "8ae21aa86233f4402f32277cd752eecbcd1130d8c65be369065ba12227e94e7d"
+        },
+        {
+          "file": "sounds/Tryndamere_Original_R_Deactivate_SFX.ogg",
+          "label": "Tryndamere Original R Deactivate SFX",
+          "sha256": "50d150809c1cc752aa68ceebcb0f595e0d9fd61bd7f247cb0b40a983a3512076"
+        },
+        {
+          "file": "sounds/Tryndamere_Original_R_SFX.ogg",
+          "label": "Tryndamere Original R SFX",
+          "sha256": "7529a0aed5e2dc61e02221623fa25a42e94ed09e17191085fb39fd41e888144a"
+        }
+      ]
+    },
+    "user.spam": {
+      "sounds": [
+        {
+          "file": "sounds/Tryndamere_Original_BasicAttack_0.ogg",
+          "label": "Tryndamere Original BasicAttack 0",
+          "sha256": "061f0a19e49c6b8118dc7e69f1865ad64dbed1578478882059d8e110918cfdf2"
+        },
+        {
+          "file": "sounds/Tryndamere_Original_BasicAttack_1.ogg",
+          "label": "Tryndamere Original BasicAttack 1",
+          "sha256": "7c6ffe24401ef9afdcf2e4f973cb64b03d6fe5025a9615208de5ef415780913b"
+        },
+        {
+          "file": "sounds/Tryndamere_Original_BasicAttack_2.ogg",
+          "label": "Tryndamere Original BasicAttack 2",
+          "sha256": "b864519d9b67dc5c12521fc476eecea6dbff940f7ed3dd927940d61e60d3da02"
+        },
+        {
+          "file": "sounds/Tryndamere_Original_BasicAttack_3.ogg",
+          "label": "Tryndamere Original BasicAttack 3",
+          "sha256": "407c92306cfe11418544016a2b7a39fa37d99d916b5b3c865834adc0e495671c"
+        }
+      ]
+    },
+    "session.end": {
+      "sounds": [
+        {
+          "file": "sounds/Tryndamere_Demonblade_E_0.ogg",
+          "label": "Tryndamere Demonblade E 0",
+          "sha256": "445224c17d2a4238957f0f9841b6bbcedbeb211b9af0270ed81b044f0b9b9d00"
+        },
+        {
+          "file": "sounds/Tryndamere_Demonblade_E_1.ogg",
+          "label": "Tryndamere Demonblade E 1",
+          "sha256": "ddbccb3093e51ab7dff9a32aa9ce84a5384acee7cb45ac15ca141c975f48c483"
+        },
+        {
+          "file": "sounds/Tryndamere_Demonblade_E_2.ogg",
+          "label": "Tryndamere Demonblade E 2",
+          "sha256": "f4449f0664d0e337215f2066beab6864ed29a4c6eca6754b9998fba8e4596e61"
+        },
+        {
+          "file": "sounds/Tryndamere_Demonblade_E_3.ogg",
+          "label": "Tryndamere Demonblade E 3",
+          "sha256": "900b3f85d6d082c94b53933692fe8a188849ac3cc3d1022051a109d3b821df39"
+        },
+        {
+          "file": "sounds/Tryndamere_Original_W_SFX.ogg",
+          "label": "Tryndamere Original W SFX",
+          "sha256": "ec2f42e90101ac5599fa5a979391009861fe499018aab4def20b8af14bba82f6"
+        }
+      ]
+    }
+  }
+}
